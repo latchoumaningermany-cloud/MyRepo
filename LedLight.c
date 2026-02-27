@@ -13,4 +13,5 @@ void main(void)
    printf("Adress of ptr=%d\n",ptr);
    //printf("Value of c=%d\n",c);
    printf("Adress of ptr2=%d\n",ptr2);
+   printf("test\n");
 }
